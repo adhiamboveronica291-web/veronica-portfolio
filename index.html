@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Veronica's portfolio showcasing web design, development, and creative solutions."
+    />
+    <title>Veronica | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="#home" class="brand">Veronica</a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#projects">Projects</a>
+          <a href="#resources">Resources</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <div class="hero-content">
+          <p class="eyebrow">Hello, I’m Veronica Opiyo an experienced designer and front-end developer.</p>
+          <h1>Crafting digital experiences that feel effortless and memorable.</h1>
+          <p class="hero-copy">
+            I’m a designer and front-end developer focused on building modern, user-centered websites
+            and products.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View My Work</a>
+            <a class="btn btn-secondary" href="#contact">Let’s Connect</a>
+          </div>
+          <ul class="hero-highlights">
+            <li>Responsive design</li>
+            <li>Clean UI systems</li>
+            <li>Fast, accessible websites</li>
+          </ul>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <img class="profile-photo" src="profile.jpeg" alt="Portrait of Veronica" />
+          <div>
+            <h2>Available for freelance work</h2>
+            <p>Creating engaging websites for brands, startups, and creators.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2>I blend creativity with strategy to build purposeful products.</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            I love turning ideas into intuitive digital experiences with thoughtful visuals and simple
+            interactions. My process combines visual design, front-end development, and a strong eye
+            for detail.
+          </p>
+          <div class="stats-card">
+            <div>
+              <strong>4+</strong>
+              <span>Years experience</span>
+            </div>
+            <div>
+              <strong>20+</strong>
+              <span>Projects shipped</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Client satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and technologies I use every day.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Design</h3>
+            <ul>
+              <li>UI/UX Design</li>
+              <li>Wireframing</li>
+              <li>Visual Identity</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Development</h3>
+            <ul>
+              <li>HTML5 & CSS3</li>
+              <li>JavaScript</li>
+              <li>React</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Workflow</h3>
+            <ul>
+              <li>Figma</li>
+              <li>Git & GitHub</li>
+              <li>Performance Optimization</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Gallery</p>
+          <h2>A few snapshots from my creative journey.</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Creative workspace with laptop and design tools" />
+            <figcaption>Design inspiration from a calm studio setup.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80" alt="Modern office with collaborative design board" />
+            <figcaption>Building thoughtful interfaces with a collaborative mindset.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Laptop and notebook on a bright desk" />
+            <figcaption>Turning ideas into polished digital experiences.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="projects" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Featured Projects</p>
+          <h2>Selected work that reflects my approach.</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Studio Landing Page</h3>
+            <p>A modern landing page for a creative studio with striking visuals and strong conversion flow.</p>
+            <a href="#contact">Launch project</a>
+          </article>
+          <article class="project-card">
+            <h3>Commerce Dashboard</h3>
+            <p>A clean analytics dashboard that makes complex data feel clear and approachable.</p>
+            <a href="#contact">Explore case study</a>
+          </article>
+          <article class="project-card">
+            <h3>Personal Brand Site</h3>
+            <p>A polished portfolio site designed to tell a story and highlight impact with confidence.</p>
+            <a href="#contact">See details</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="resources" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Resume & Certificates</p>
+          <h2>Keep your CV and certifications easy to access.</h2>
+        </div>
+        <div class="resources-grid">
+          <div class="upload-card">
+            <h3>Upload files</h3>
+            <p>Share your CV, certificates, or training documents here.</p>
+            <label class="file-upload" for="fileInput">
+              <span>Select files</span>
+              <input id="fileInput" type="file" multiple accept=".pdf,.doc,.docx,.png,.jpg,.jpeg" />
+            </label>
+            <p class="upload-summary" id="uploadSummary">0 files selected</p>
+            <ul id="fileList" class="file-list">
+              <li>No files selected yet.</li>
+            </ul>
+          </div>
+          <div class="upload-card certificates-card">
+            <h3>Certificates</h3>
+            <p>These certificates demonstrate your skills and training.</p>
+            <ul class="certificate-list">
+              <li><a href="certificates/Introduction_to_Modern_AI.pdf" target="_blank">Introduction to Modern AI — Certificate</a></li>
+              <li><a href="certificates/Computer_Hardware_Basics.pdf" target="_blank">Computer Hardware Basics — Certificate</a></li>
+              <li><a href="certificates/Operating_Systems_Basics.pdf" target="_blank">Operating Systems Basics — Certificate</a></li>
+            </ul>
+          </div>
+          <div class="upload-card info-card">
+            <h3>What to include</h3>
+            <ul>
+              <li>Updated CV in PDF or Word format</li>
+              <li>Certificates and course completion documents</li>
+              <li>Any portfolio-ready visuals or references</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something meaningful together.</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <p>Email</p>
+            <a href="mailto:adhiamboveronica291@gmail.com">adhiamboveronica291@gmail.com</a>
+            <p>Location</p>
+            <span>Remote • Available worldwide</span>
+          </div>
+          <form class="contact-form">
+            <label>
+              Name
+              <input type="text" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Message
+              <textarea rows="5" placeholder="Tell me about your idea" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Veronica. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#home">Top</a>
+          <a href="#projects">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
